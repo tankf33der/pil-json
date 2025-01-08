@@ -1,4 +1,4 @@
-(load "@lib/json.l")
+(load "@lib/jsonNEW.l")
 
 (cd "./json-org")
 (for F (dir ".")
@@ -9,7 +9,7 @@
 (cd "../nst")
 (for F (dir ".")
    (catch '(NIL) (in F (readJson)))
-   (when @@ (prinl "file:" F " failed"))
+   (when (and @@ (= "y" (car (chop F)))) (prinl "file:" F " failed"))
 )
 
 (msg 'ok)
