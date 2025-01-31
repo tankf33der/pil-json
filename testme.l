@@ -1,4 +1,4 @@
-(load "@lib/jsonNEW.l")
+(load "@lib/json.l")
 
 (cd "./json-org")
 (for F (dir ".")
